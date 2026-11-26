@@ -160,6 +160,8 @@
   .flag.rev .flag-frame { order: 2; }
   .flag .cta { gap: 10px; }
   .flag .cta .btn { padding: 11px 16px; font-size: 12px; }
+  .af-links { display: flex; flex-wrap: wrap; gap: 8px 18px; font-family: var(--mono); font-size: 12px; font-weight: 700; text-transform: uppercase; margin-top: -12px; }
+  .af-video[hidden] { display: none; }
   /* admin call: enlarged, with mini prints */
   .admin-call { margin-top: 44px; border: 1px solid var(--line-strong); background: var(--surface); box-shadow: var(--shadow-card); padding: 28px 30px 30px; }
   .admin-call .kicker { display: block; margin-bottom: 12px; }
@@ -223,6 +225,7 @@
     <a href="#top" class="logo"><span class="p">&gt;_</span> FELIPPE_YANN</a>
     <div class="nav-links">
       <a class="navlink" href="#flagship" data-i18n="nav1">FLAGSHIP</a>
+      <a class="navlink" href="#agentfi">AGENTFI</a>
       <a class="navlink" href="#projects" data-i18n="nav2">PROJECTS</a>
       <a class="navlink" href="#case-studies" data-i18n="nav3">CASE STUDIES</a>
       <a class="navlink" href="#stack" data-i18n="nav4">STACK</a>
@@ -296,9 +299,43 @@
     </div>
   </section>
 
+  <section id="agentfi">
+    <div class="wrap">
+      <p class="kicker bracket reveal" data-i18n="afk"><b>02</b> / building now</p>
+      <div class="flag rev" style="margin-top:26px;">
+        <div class="flag-frame reveal">
+          <div class="frame-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>&nbsp;&gt;_ agentfi.cc</div>
+          <a class="af-media" href="https://www.agentfi.cc/verify/index.html?vault=0xA0BfD474378bB8F7Ee96294313a3832B26f4D7A3&amp;invoice=QDAY-2026-11-24-001"><img src="assets/agentfi/qday-cover.webp" alt="AgentFi demo cover: paid once, proven on-chain" data-pt-alt="Capa da demo do AgentFi: pago uma vez, provado on-chain" loading="lazy"></a>
+        </div>
+        <div class="reveal">
+          <p class="kicker bracket" data-i18n="afkick">AI agents <b>//</b> developer alpha</p>
+          <h2>AgentFi</h2>
+          <p class="tag" data-i18n="aftag">An AI agent that pays each invoice once, <span class="hl">verifiable on-chain without a wallet.</span></p>
+          <p class="meta" style="margin-bottom:18px;" data-i18n="afproof">Entry in progress: QDay Aevum Builder Challenge #1, Invoice Payments track &middot; deadline 11 Dec 2026</p>
+          <p data-i18n="afp">Spend rules and a payment ledger for AI agents that buy paid APIs and pay invoices. The budget is enforced before anything is signed, payment and delivery are recorded as separate facts, and a payment with an uncertain outcome is reconciled against the chain instead of retried. In the challenge demo the agent crashes right after paying; when the same invoice comes back, it recovers the original receipt instead of paying twice. Self-hosted TypeScript API and MCP server.</p>
+          <div class="taglist">
+            <span class="tagm">TypeScript</span><span class="tagm">MCP</span><span class="tagm">x402</span><span class="tagm">Aevum Testnet</span><span class="tagm">Reconciliation</span>
+          </div>
+          <div class="cta">
+            <a class="btn primary" href="https://www.agentfi.cc/verify/index.html?vault=0xA0BfD474378bB8F7Ee96294313a3832B26f4D7A3&amp;invoice=QDAY-2026-11-24-001" data-i18n="afb1">Verify the receipt &rarr;</a>
+            <a class="btn af-video" id="afVideo" href="#" hidden data-i18n="afb2">Watch the demo (40 s) &rarr;</a>
+            <a class="btn" href="https://www.agentfi.cc/how-it-works" data-i18n="afb3">How it works &rarr;</a>
+          </div>
+          <div class="af-links">
+            <a href="https://explorer-test.qday.info/tx/0x2567affd1917fed9055e7ad8ed517845e41ed9b356ccb8f954bc458030976d4b" data-i18n="afl1">testnet tx &rarr;</a>
+            <a href="https://github.com/felippeyann/agentfi/tree/31d1c1a01f0f0beba13d2002edf9ad1218d6e144/packages/invoice-agent" data-i18n="afl2">invoice agent code &rarr;</a>
+            <a href="https://qday.io/builder-challenge" data-i18n="afl3">the challenge &rarr;</a>
+            <a href="agentfi.html" data-i18n="afl4">the project &rarr;</a>
+            <a href="https://github.com/felippeyann/agentfi">repo &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="projects">
     <div class="wrap">
-      <p class="kicker bracket reveal" data-i18n="pk"><b>02</b> / featured</p>
+      <p class="kicker bracket reveal" data-i18n="pk"><b>03</b> / featured</p>
       <h2 class="reveal" data-i18n="ph">More projects</h2>
       <div class="cards">
         <article class="card reveal">
@@ -333,25 +370,13 @@
             <div class="links"><a href="lexi.html" data-i18n="p3t">the product &rarr;</a><a href="https://github.com/felippeyann/felippeyann/blob/main/case-studies/lexi.md" data-i18n="p3l">case study &rarr;</a></div>
           </div>
         </article>
-        <article class="card reveal">
-          <div class="thumb"><div class="poster">
-            <span class="sm">// x402 &middot; mcp &middot; open source</span>
-            <span class="big">AgentFi</span>
-            <span class="sm" data-i18n="p4s">developer alpha</span>
-          </div></div>
-          <div class="body">
-            <h3>AgentFi</h3>
-            <p data-i18n="p4p">Spend rules and a ledger for AI agents that buy paid APIs: the agent pays over x402 within limits the operator sets, a purchase that breaks them is refused before anything is signed, and payment and delivery are tracked apart. Archived in May 2026 with a public postmortem, narrowed and reopened in November as a developer alpha you can run locally on a fork.</p>
-            <div class="links"><a href="agentfi.html" data-i18n="p4l">the project &rarr;</a><a href="https://agentfi.cc" data-i18n="p4w">landing &rarr;</a><a href="https://github.com/felippeyann/agentfi">repo &rarr;</a></div>
-          </div>
-        </article>
       </div>
     </div>
   </section>
 
   <section id="case-studies">
     <div class="wrap">
-      <p class="kicker bracket reveal" data-i18n="ck"><b>03</b> / deep dives</p>
+      <p class="kicker bracket reveal" data-i18n="ck"><b>04</b> / deep dives</p>
       <h2 class="reveal" data-i18n="ch">Engineering case studies</h2>
       <div class="cs-list">
         <a class="cs reveal" href="https://github.com/felippeyann/felippeyann/blob/main/case-studies/revops-analytics.md" data-i18n="cs3"><b>RevOps data platform</b><span>ODS on Postgres, health-checked syncs, and a reproducible LLM evaluation engine for sales calls.</span><span class="go">read &rarr;</span></a>
@@ -364,7 +389,7 @@
 
   <section id="stack">
     <div class="wrap">
-      <p class="kicker bracket reveal" data-i18n="sk"><b>04</b> / toolbox</p>
+      <p class="kicker bracket reveal" data-i18n="sk"><b>05</b> / toolbox</p>
       <h2 class="reveal">Stack</h2>
       <div class="stack">
         <div class="col reveal"><h4 data-i18n="st1">Data engineering</h4><p data-i18n="sp1">SQL, Python, PostgreSQL, Supabase, BigQuery, layered modeling (raw, conformed, serving), API and webhook ingestion, pg_cron jobs, Edge Functions (TypeScript), entity resolution, reverse ETL, sync health checks</p></div>
@@ -405,6 +430,13 @@
       paint();
     });
   })();
+  // AgentFi demo video: set the public URL (e.g. YouTube) once it is uploaded; the button stays hidden until then
+  const AGENTFI_VIDEO_URL = '';
+  if (AGENTFI_VIDEO_URL) {
+    const v = document.getElementById('afVideo');
+    v.href = AGENTFI_VIDEO_URL; v.hidden = false;
+    document.querySelector('#agentfi .af-media').href = AGENTFI_VIDEO_URL;
+  }
   // nav border on scroll
   const nav = document.getElementById('nav');
   addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 8), { passive: true });
@@ -425,6 +457,13 @@
       c3: '<b>Auditor ATS</b> <span class="g">&#9679;</span> SaaS de IA em produ&ccedil;&atilde;o',
       c4: '<b>AgentFi</b> ledger de gastos de agentes, alpha',
       fk01: '<b>01</b> / destaque',
+      afk: '<b>02</b> / em constru&ccedil;&atilde;o',
+      afkick: 'agentes de IA <b>//</b> developer alpha',
+      aftag: 'Um agente de IA que paga cada fatura uma vez s&oacute;, <span class="hl">verific&aacute;vel on-chain sem carteira.</span>',
+      afproof: 'Inscri&ccedil;&atilde;o em andamento: QDay Aevum Builder Challenge #1, trilha Invoice Payments &middot; prazo 11 dez 2026',
+      afp: 'Regras de gasto e um ledger de pagamentos para agentes de IA que compram APIs pagas e pagam faturas. O or&ccedil;amento &eacute; aplicado antes de qualquer assinatura, pagamento e entrega s&atilde;o registrados como fatos separados, e um pagamento de resultado incerto &eacute; reconciliado contra a chain em vez de repetido. Na demo do desafio, o agente cai logo depois de pagar; quando a mesma fatura volta, ele recupera o recibo original em vez de pagar duas vezes. API em TypeScript e servidor MCP, self-hosted.',
+      afb1: 'Verificar o recibo &rarr;', afb2: 'Ver a demo (40 s) &rarr;', afb3: 'Como funciona &rarr;',
+      afl1: 'tx na testnet &rarr;', afl2: 'c&oacute;digo do agente &rarr;', afl3: 'o desafio &rarr;', afl4: 'o projeto &rarr;',
       fkick: 'SaaS de IA <b>//</b> em produ&ccedil;&atilde;o',
       ftag: 'Um SaaS de an&aacute;lise de curr&iacute;culos com IA, <span class="hl">constru&iacute;do e operado solo.</span>',
       fproof: '1.797 testes automatizados &middot; 78 cloud functions em produ&ccedil;&atilde;o &middot; 0,43% de taxa de erro no pipeline',
@@ -435,7 +474,7 @@
       asub: 'KPIs de neg&oacute;cio e produto, aquisi&ccedil;&atilde;o e atribui&ccedil;&atilde;o, receita e P&amp;L, intelig&ecirc;ncia de mercado anonimizada (LGPD), lifecycle e e-mail, opera&ccedil;&otilde;es e um feed em tempo real. Este tour usa dados sint&eacute;ticos, mas espelha a estrutura exata que roda em produ&ccedil;&atilde;o.',
       am1: 'Vis&atilde;o geral', am2: 'Receita', am3: 'Mercado', am4: 'Aquisi&ccedil;&atilde;o', am5: 'Ao vivo',
       abtn: 'Explorar os 10 pain&eacute;is &rarr;',
-      pk: '<b>02</b> / destaques', ph: 'Mais projetos',
+      pk: '<b>03</b> / destaques', ph: 'Mais projetos',
       p0p: 'Uma plataforma unificada de dados de receita pra explorar clicando: data store operacional alimentado por fontes de CRM, marketing e regulat&oacute;rias, golden record (MDM) com proveni&ecirc;ncia, reverse ETL que escreve decis&otilde;es de volta no CRM e health check em cada fluxo. Espelha a arquitetura que opero em produ&ccedil;&atilde;o, com dados 100% sint&eacute;ticos.',
       p0l: 'ao vivo &rarr;',
       p1h: 'Previs&atilde;o da Copa 2026',
@@ -446,15 +485,12 @@
       p2l: 'ao vivo &rarr;',
       p3p: 'Curadoria personalizada de not&iacute;cias de IA: s&iacute;ntese por LLM com proveni&ecirc;ncia por afirma&ccedil;&atilde;o, stack self-hosted de ingest&atilde;o RSS com su&iacute;te de testes de verdade e QA pr&eacute;-lan&ccedil;amento guiado por automa&ccedil;&atilde;o de browser. Expo + Firebase, beta t&eacute;cnico.',
       p3l: 'estudo de caso &rarr;', p3t: 'o produto &rarr;',
-      p4s: 'developer alpha',
-      p4p: 'Regras de gasto e um ledger para agentes de IA que compram APIs pagas: o agente paga via x402 dentro dos limites que o operador define, uma compra que os viola &eacute; recusada antes de qualquer assinatura, e pagamento e entrega s&atilde;o registrados separadamente. Arquivado em maio de 2026 com postmortem p&uacute;blico, estreitado e reaberto em novembro como developer alpha que roda localmente num fork.',
-      p4l: 'o projeto &rarr;', p4w: 'landing &rarr;',
-      ck: '<b>03</b> / mergulhos', ch: 'Estudos de caso de engenharia',
+      ck: '<b>04</b> / mergulhos', ch: 'Estudos de caso de engenharia',
       cs1: '<b>Auditor ATS</b><span>Um SaaS de IA constru&iacute;do solo, em produ&ccedil;&atilde;o: arquitetura serverless, hardening guiado por incidentes, privacidade por design.</span><span class="go">ler &rarr;</span>',
       cs2: '<b>Lexi</b><span>Curadoria de not&iacute;cias de IA da ingest&atilde;o RSS &agrave; s&iacute;ntese adaptativa, com cita&ccedil;&otilde;es e proveni&ecirc;ncia como recursos de primeira classe.</span><span class="go">ler &rarr;</span>',
       cs3: '<b>Plataforma de dados RevOps</b><span>ODS em Postgres, syncs com health check e um motor reprodut&iacute;vel de avalia&ccedil;&atilde;o LLM pra calls de venda.</span><span class="go">ler &rarr;</span>',
       cs4: '<b>BI pra um SaaS de CRM</b><span>Dashboards de TV, pipelines Python aut&ocirc;nomos e um sistema editorial com IA pra uma opera&ccedil;&atilde;o de receita B2B.</span><span class="go">ler &rarr;</span>',
-      sk: '<b>04</b> / ferramentas',
+      sk: '<b>05</b> / ferramentas',
       st1: 'Engenharia de dados',
       sp1: 'SQL, Python, PostgreSQL, Supabase, BigQuery, modelagem em camadas (bruta, conformada, consumo), ingest&atilde;o via API e webhooks, jobs pg_cron, Edge Functions (TypeScript), resolu&ccedil;&atilde;o de entidades, reverse ETL, health checks de sync',
       st2: 'Revenue ops &amp; BI',
